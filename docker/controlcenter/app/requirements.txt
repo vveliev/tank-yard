@@ -32,5 +32,5 @@ seaborn==0.8
 six==1.10.0
 swagger-spec-validator==2.1.0
 typing==3.6.2
-urllib3==1.26.5
+urllib3==2.8.0
 Werkzeug==3.1.9
